@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Env
+.env
+env/
+*.env
+
+# Expo / React Native
+.expo/
+.expo-shared/
+android/
+ios/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
